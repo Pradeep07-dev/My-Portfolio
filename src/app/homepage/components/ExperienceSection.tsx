@@ -97,8 +97,8 @@ export default function ExperienceSection() {
             </h2>
           </div>
           <a
-            href="/assets/images/logo.png"
-            download="resume_test.png"
+            href="/assets/Resume_Pradeep_Reddy.pdf"
+            download="Pradeep_Reddy_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="cta-btn cta-btn-ghost "

@@ -18,63 +18,63 @@ interface Project {
 const projects: Project[] = [
   {
     id: 1,
-    title: "ShopStream",
+    title: "ResumeLens",
     description:
-      "Full-stack e-commerce platform with real-time inventory, Stripe payments, and a React Native companion app. Handles 10k+ daily transactions with Redis-cached product feeds.",
+      "AI-powered resume builder that lets users create, customize, and download professional CVs in minutes. Features multiple templates, live preview links and PDF export with Gemini-powered assistance.",
     tags: [
-      "Next.js",
-      "TypeScript",
+      "React",
       "Node.js",
-      "Redis",
-      "PostgreSQL",
-      "React Native",
+      "Express",
+      "Redux",
+      "MongoDB",
+      "Gemini-3-flash",
+      "ImageKit",
     ],
-    image:
-      "https://img.rocket.new/generatedImages/rocket_gen_img_1a0689cb4-1773122004391.png",
+    image: "/assets/projects/ResumeLens.png",
     imageAlt:
-      "E-commerce dashboard with product grid and analytics charts on dark screen",
+      "AI resume builder interface with customizable templates and live preview",
     year: "2025",
-    link: "#",
+    link: "https://resume-lens-sigma.vercel.app/",
     featured: true,
   },
   {
     id: 2,
-    title: "FlowBoard",
+    title: "OneInbox",
     description:
-      "Collaborative project management tool with GraphQL subscriptions for live updates, drag-and-drop Kanban, and role-based access control.",
-    tags: ["React", "GraphQL", "Express", "PostgreSQL", "Redux"],
-    image:
-      "https://img.rocket.new/generatedImages/rocket_gen_img_181fdde7f-1772381660696.png",
+      "Collaborative shared inbox platform enabling teams to manage support emails in real-time with role-based access, workflow tracking, and secure domain-based email handling.",
+    tags: ["Next.js", "Postmark", "Supabase", "Typescript"],
+    image: "/assets/projects/OneInbox.png",
     imageAlt:
-      "Kanban board interface with colored task cards and team collaboration features",
-    year: "2024",
-    link: "#",
+      "Team email dashboard with shared inbox, activity tracking, and workflow stages",
+    year: "2025",
+    link: "https://one-inbox.vercel.app/",
+    featured: true,
   },
   {
     id: 3,
-    title: "PulseAPI",
+    title: "MovieSaga",
     description:
-      "Lightweight API monitoring service deployed on AWS Lambda. Sends Slack/email alerts for downtime with sub-second detection.",
-    tags: ["Node.js", "AWS", "TypeScript", "tRPC", "MySQL"],
-    image:
-      "https://img.rocket.new/generatedImages/rocket_gen_img_1f7af26c2-1774501099667.png",
+      "Movie discovery app that provides detailed information on movies, TV shows and series with trailers, cast details, ratings and watchlist functionality using MovieDB API.",
+    tags: ["React", "Material UI", "MovieDB API"],
+    image: "/assets/projects/MovieSaga.png",
     imageAlt:
-      "API monitoring dashboard showing uptime graphs and alert status indicators",
+      "Movie browsing interface showing posters, ratings, and trailer previews",
     year: "2024",
-    link: "#",
+    link: "https://movie-saga-two.vercel.app/",
+    featured: true,
   },
   {
     id: 4,
-    title: "NativeNotes",
+    title: "HabitFlow",
     description:
-      "Offline-first note-taking React Native app with Zustand state management, markdown support, and iCloud/Google Drive sync.",
-    tags: ["React Native", "Zustand", "TypeScript", "JavaScript"],
-    image:
-      "https://img.rocket.new/generatedImages/rocket_gen_img_124601b7b-1768496418860.png",
+      "Modern habit tracker app built with React Native and Appwrite, featuring real-time sync, streak tracking, authentication and a clean mobile-first UI.",
+    tags: ["React Native", "Expo", "Appwrite", "Typescript"],
+    image: "/assets/projects/HabitFlow.png",
     imageAlt:
-      "Mobile notes app showing clean list of notes with markdown preview on smartphone",
-    year: "2025",
-    link: "#",
+      "Mobile habit tracker app showing streaks, completed habits, and clean UI",
+    year: "2026",
+    link: "https://habit-flow-lime.vercel.app/",
+    featured: true,
   },
 ];
 

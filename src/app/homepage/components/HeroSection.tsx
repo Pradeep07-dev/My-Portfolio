@@ -57,7 +57,7 @@ export default function HeroSection() {
               textShadow: "none",
             }}
           >
-            I help founders turn ideas
+            Building systems that scale
           </h1>
           <div className="flex flex-wrap justify-center items-center pb-3">
             <h1
@@ -68,7 +68,7 @@ export default function HeroSection() {
                 color: "white",
               }}
             >
-              into seamless
+              engineering products that last
             </h1>
             <h1
               className="inline-block ml-2 md:ml-3"
@@ -87,7 +87,7 @@ export default function HeroSection() {
                 letterSpacing: "0.02em",
               }}
             >
-              digital experiences
+              real impact
             </h1>
           </div>
         </div>

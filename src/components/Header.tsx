@@ -218,40 +218,6 @@ export default function Header() {
                   </button>
                 </li>
               ))}
-              {/* <li>
-                <button
-                  onClick={() => handleNavClick("Contact", "#contact")}
-                  className="relative inline-block cursor-pointer"
-                  style={{
-                    height: "100%",
-                    borderRadius: 9999,
-                    background: "rgba(255,255,255,0.1)",
-                    padding: "6px 16px",
-                    fontSize: "0.875rem",
-                    fontWeight: 300,
-                    fontFamily: "'Outfit', sans-serif",
-                    color: "rgba(255,255,255,0.7)",
-                    border: "none",
-                    cursor: "pointer",
-                    transition: "background 0.3s, color 0.3s",
-                    whiteSpace: "nowrap",
-                  }}
-                  onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLElement).style.background =
-                      "rgba(255,255,255,0.15)";
-                    (e.currentTarget as HTMLElement).style.color =
-                      "rgba(255,255,255,0.9)";
-                  }}
-                  onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLElement).style.background =
-                      "rgba(255,255,255,0.1)";
-                    (e.currentTarget as HTMLElement).style.color =
-                      "rgba(255,255,255,0.7)";
-                  }}
-                >
-                  Book a Call
-                </button>
-              </li> */}
             </ul>
           </div>
         </nav>

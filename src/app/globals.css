@@ -33,7 +33,6 @@ body {
 }
 
 @theme {
-  /* Colors */
   --color-bg: #000000;
   --color-bg-2: #0a0a0a;
   --color-bg-card: #111111;
@@ -44,16 +43,13 @@ body {
   --color-fg-subtle: #3a3a3a;
   --color-border: rgba(255, 255, 255, 0.07);
 
-  /* Font families */
   --font-sans: "DM Sans", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
   --font-outfit: "Outfit", sans-serif;
 
-  /* Font sizes */
   --text-2xs: 10px;
   --text-hero: clamp(3.5rem, 10vw, 8.5rem);
 
-  /* Animations */
   --animate-marquee: marquee 30s linear infinite;
   --animate-spin-slow: spinSlow 8s linear infinite;
   --animate-fade-in-down: fadeInDown 0.8s ease-out forwards;
@@ -61,7 +57,6 @@ body {
   --animate-gradient-x: gradientX 4s ease infinite;
   --animate-shine: shine 5s linear infinite;
 
-  /* Keyframes */
   @keyframes marquee {
     0% {
       transform: translateX(0);
@@ -130,7 +125,6 @@ body {
     0 0 40px rgba(2, 85, 251, 0.2);
 }
 
-/* Custom Cursor */
 #dev-cursor {
   position: fixed;
   width: 10px;
@@ -153,7 +147,6 @@ body {
   transform: translate(-15px, -15px) !important;
 }
 
-/* Noise overlay */
 .noise-overlay {
   position: fixed;
   top: 0;
@@ -166,7 +159,6 @@ body {
   z-index: 9998;
 }
 
-/* Mesh gradient background */
 .mesh-bg {
   position: absolute;
   inset: 0;
@@ -225,7 +217,6 @@ body {
   }
 }
 
-/* Terminal cursor blink */
 @keyframes termBlink {
   0%,
   100% {
@@ -265,7 +256,6 @@ body {
   animation: termBlink 1.2s ease-in-out infinite;
 }
 
-/* Scroll reveal base */
 .reveal {
   opacity: 1;
   transform: none;
@@ -283,7 +273,6 @@ body {
   transform: translateY(0);
 }
 
-/* Stagger delays */
 .delay-100 {
   transition-delay: 0.1s;
 }
@@ -300,10 +289,8 @@ body {
   transition-delay: 0.5s;
 }
 
-/* Project card */
 .project-card {
   background: var(--bg-card);
-  /* background: black; */
   border: 1px solid var(--border);
   border-radius: 12px;
   overflow: hidden;
@@ -315,11 +302,9 @@ body {
 .project-card:hover {
   border-color: var(--border-hover);
   transform: translateY(-4px);
-  /* box-shadow: 0 20px 60px rgba(255, 0, 0, 0.06); */
   box-shadow: 0 -20px 80px -20px rgba(255, 255, 255, 0.12) inset;
 }
 
-/* Tech pill */
 .tech-pill {
   display: inline-flex;
   align-items: center;
@@ -334,13 +319,6 @@ body {
   white-space: nowrap;
 }
 
-/* .tech-pill:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: var(--accent-dim);
-} */
-
-/* Skill badge */
 .skill-badge {
   display: inline-flex;
   align-items: center;
@@ -362,7 +340,6 @@ body {
   transform: scale(1.04);
 }
 
-/* Experience row */
 .exp-row {
   border-top: 1px solid var(--border);
   transition: border-color 0.3s ease;
@@ -372,7 +349,6 @@ body {
   border-top-color: var(--border-hover);
 }
 
-/* Accent line */
 .accent-line {
   display: inline-block;
   width: 32px;
@@ -382,7 +358,6 @@ body {
   margin-right: 12px;
 }
 
-/* Section label */
 .section-label {
   font-family: "JetBrains Mono", monospace;
   font-size: 11px;
@@ -391,7 +366,6 @@ body {
   color: var(--accent);
 }
 
-/* CTA button */
 .cta-btn {
   display: inline-flex;
   align-items: center;
@@ -418,7 +392,6 @@ body {
 }
 
 .cta-btn-ghost {
-  /* border-color: var(--border); */
   border-color: var(--fg-muted);
   color: var(--fg-muted);
 }
@@ -430,7 +403,6 @@ body {
   box-shadow: none;
 }
 
-/* Nav link */
 .nav-link {
   font-family: "JetBrains Mono", monospace;
   font-size: 12px;
@@ -460,7 +432,6 @@ body {
   width: 100%;
 }
 
-/* Bento grid */
 .bento-grid {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -490,7 +461,6 @@ body {
   }
 }
 
-/* Scrollbar */
 ::-webkit-scrollbar {
   width: 4px;
 }
@@ -505,13 +475,11 @@ body {
   background: var(--fg-muted);
 }
 
-/* Selection */
 ::selection {
   background: rgba(0, 212, 255, 0.2);
   color: var(--fg);
 }
 
-/* Marquee animation */
 @keyframes marquee {
   0% {
     transform: translateX(0);
@@ -521,7 +489,6 @@ body {
   }
 }
 
-/* Shine animation for badge text */
 @keyframes shine {
   0% {
     background-position: 200% 0;
@@ -531,7 +498,6 @@ body {
   }
 }
 
-/* Gradient X animation for colorful text */
 @keyframes gradientX {
   0% {
     background-position: 0% 50%;
@@ -544,7 +510,6 @@ body {
   }
 }
 
-/* Slow spin for OPEN TO WORK badge */
 @keyframes spinSlow {
   from {
     transform: rotate(0deg);
@@ -554,7 +519,6 @@ body {
   }
 }
 
-/* Bounce for scroll arrow */
 @keyframes bounce {
   0%,
   100% {
@@ -567,7 +531,6 @@ body {
   }
 }
 
-/* Fade in down for hero badge */
 @keyframes fadeInDown {
   from {
     opacity: 0;
@@ -583,7 +546,6 @@ body {
   animation: fadeInDown 0.8s ease-out forwards;
 }
 
-/* Fade in up */
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -599,7 +561,6 @@ body {
   animation: fadeInUp 0.8s ease-out 0.4s forwards;
 }
 
-/* Group hover for about section arrow */
 .group:hover .group-hover\:\[transform\:translateX\(0\)\!important\] {
   transform: translateX(0) !important;
 }

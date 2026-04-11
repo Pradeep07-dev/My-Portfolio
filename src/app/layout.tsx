@@ -9,8 +9,6 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: "Pradeep Reddy Portfolio — Software Engineer & Full-Stack Developer",
-  description:
-    "Portfolio of a software engineer with 2+ years building full-stack apps with React, React Native, Next.js, Node.js, TypeScript and cloud infrastructure.",
   icons: {
     icon: [{ url: "/favicon.ico", type: "image/x-icon" }],
   },

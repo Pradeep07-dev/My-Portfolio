@@ -97,7 +97,7 @@ export default function ExperienceSection() {
             </h2>
           </div>
           <a
-            href="/assets/Resume_Pradeep_Reddy.pdf"
+            href="/assets/Resume-Pradeep-Reddy.pdf"
             download="Pradeep_Reddy_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"

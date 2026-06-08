@@ -18,6 +18,19 @@ interface Project {
 const projects: Project[] = [
   {
     id: 1,
+    title: "Labtin Diagnostics",
+    description:
+      "Comprehensive laboratory management platform that digitizes diagnostic workflows by centralizing patient records, doctor information, test management and report generation. Enables real-time report delivery, customizable print templates and streamlined operations for diagnostic centers.",
+    tags: ["Next.js", "TypeScript", "Redux", "tRPC", "Drizzle", "MySQL"],
+    image: "/assets/projects/LabAuto.png",
+    imageAlt:
+      "Laboratory management dashboard with patient records, reports and workflow management",
+    year: "2024",
+    link: "https://labauto.in/",
+    featured: true,
+  },
+  {
+    id: 2,
     title: "ResumeLens",
     description:
       "AI-powered resume builder that lets users create, customize, and download professional CVs in minutes. Features multiple templates, live preview links and PDF export with Gemini-powered assistance.",
@@ -38,7 +51,7 @@ const projects: Project[] = [
     featured: true,
   },
   {
-    id: 2,
+    id: 3,
     title: "OneInbox",
     description:
       "Collaborative shared inbox platform enabling teams to manage support emails in real-time with role-based access, workflow tracking, and secure domain-based email handling.",
@@ -51,7 +64,40 @@ const projects: Project[] = [
     featured: true,
   },
   {
-    id: 3,
+    id: 4,
+    title: "2D Research Canvas",
+    description:
+      "Visual research and knowledge mapping platform that helps users organize, connect and explore information on an infinite canvas. Designed for researchers and learners to transform scattered notes into structured insights through an intuitive spatial workspace.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "React Flow",
+      "Zustand",
+    ],
+    image: "/assets/projects/ResearchCanvas.png",
+    imageAlt:
+      "Interactive 2D research canvas with connected notes and visual knowledge mapping",
+    year: "2026",
+    link: "https://research-canvas-two.vercel.app/",
+    featured: true,
+  },
+  {
+    id: 5,
+    title: "HabitFlow",
+    description:
+      "Modern habit tracker app built with React Native and Appwrite, featuring real-time sync, streak tracking, authentication and a clean mobile-first UI.",
+    tags: ["React Native", "Expo", "Appwrite", "Typescript"],
+    image: "/assets/projects/HabitFlow.png",
+    imageAlt:
+      "Mobile habit tracker app showing streaks, completed habits, and clean UI",
+    year: "2026",
+    link: "https://github.com/Pradeep07-dev/habit-flow",
+    featured: true,
+  },
+  {
+    id: 6,
     title: "MovieSaga",
     description:
       "Movie discovery app that provides detailed information on movies, TV shows and series with trailers, cast details, ratings and watchlist functionality using MovieDB API.",
@@ -63,20 +109,9 @@ const projects: Project[] = [
     link: "https://movie-saga-two.vercel.app/",
     featured: true,
   },
-  {
-    id: 4,
-    title: "HabitFlow",
-    description:
-      "Modern habit tracker app built with React Native and Appwrite, featuring real-time sync, streak tracking, authentication and a clean mobile-first UI.",
-    tags: ["React Native", "Expo", "Appwrite", "Typescript"],
-    image: "/assets/projects/HabitFlow.png",
-    imageAlt:
-      "Mobile habit tracker app showing streaks, completed habits, and clean UI",
-    year: "2026",
-    link: "https://habit-flow-lime.vercel.app/",
-    featured: true,
-  },
 ];
+
+console.log();
 
 export default function ProjectsSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -177,6 +212,14 @@ export default function ProjectsSection() {
           <div className="bento-d reveal-hidden delay-300">
             <ProjectCard project={projects[3]} wide />
           </div>
+
+          <div className="bento-c reveal-hidden delay-200">
+            <ProjectCard project={projects[4]} wide />
+          </div>
+
+          <div className="bento-d reveal-hidden delay-300">
+            <ProjectCard project={projects[5]} />
+          </div>
         </div>
       </div>
     </section>
@@ -193,137 +236,120 @@ function ProjectCard({
   wide?: boolean;
 }) {
   return (
-    <div
-      className="project-card h-full"
-      style={{ display: "flex", flexDirection: wide ? "row" : "column" }}
+    <a
+      href={project.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="block h-full"
     >
       <div
-        style={{
-          position: "relative",
-          overflow: "hidden",
-          flexShrink: 0,
-          ...(wide
-            ? { width: "40%", minHeight: 200 }
-            : { height: large ? 260 : 180 }),
-        }}
-      >
-        <AppImage
-          src={project.image}
-          alt={project.imageAlt}
-          fill
-          sizes="(max-width: 768px) 100vw, 50vw"
-          className="object-cover"
-          style={{
-            transition: "transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)",
-            filter: "grayscale(20%) brightness(0.85)",
-          }}
-          onMouseEnter={(e: React.MouseEvent<HTMLDivElement>) => {
-            (e.currentTarget as HTMLImageElement).style.transform =
-              "scale(1.05)";
-            (e.currentTarget as HTMLImageElement).style.filter =
-              "grayscale(0%) brightness(1)";
-          }}
-          onMouseLeave={(e: React.MouseEvent<HTMLDivElement>) => {
-            (e.currentTarget as HTMLImageElement).style.transform = "scale(1)";
-            (e.currentTarget as HTMLImageElement).style.filter =
-              "grayscale(20%) brightness(0.85)";
-          }}
-        />
-
-        <div
-          style={{
-            position: "absolute",
-            top: 12,
-            right: 12,
-            padding: "3px 8px",
-            background: "rgba(12,12,12,0.8)",
-            border: "1px solid rgba(255,255,255,0.08)",
-            borderRadius: 6,
-            fontFamily: "JetBrains Mono, monospace",
-            fontSize: 10,
-            color: "var(--fg-muted)",
-            backdropFilter: "blur(8px)",
-          }}
-        >
-          {project.year}
-        </div>
-      </div>
-
-      <div
-        style={{
-          padding: "20px 24px",
-          flex: 1,
-          display: "flex",
-          flexDirection: "column",
-          gap: 12,
-        }}
+        className="project-card h-full"
+        style={{ display: "flex", flexDirection: wide ? "row" : "column" }}
       >
         <div
           style={{
-            display: "flex",
-            alignItems: "flex-start",
-            justifyContent: "space-between",
-            gap: 8,
+            position: "relative",
+            overflow: "hidden",
+            flexShrink: 0,
+            ...(wide
+              ? { width: "40%", minHeight: 200 }
+              : { height: large ? 260 : 180 }),
           }}
         >
-          <h3
-            className="font-sans font-semibold"
+          <AppImage
+            src={project.image}
+            alt={project.imageAlt}
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="object-cover"
             style={{
-              fontSize: large ? "1.25rem" : "1.05rem",
-              color: "var(--fg)",
-              lineHeight: 1.2,
+              transition: "transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)",
+              filter: "grayscale(20%) brightness(0.85)",
+            }}
+            onMouseEnter={(e: React.MouseEvent<HTMLDivElement>) => {
+              (e.currentTarget as HTMLImageElement).style.transform =
+                "scale(1.05)";
+              (e.currentTarget as HTMLImageElement).style.filter =
+                "grayscale(0%) brightness(1)";
+            }}
+            onMouseLeave={(e: React.MouseEvent<HTMLDivElement>) => {
+              (e.currentTarget as HTMLImageElement).style.transform =
+                "scale(1)";
+              (e.currentTarget as HTMLImageElement).style.filter =
+                "grayscale(20%) brightness(0.85)";
+            }}
+          />
+
+          <div
+            style={{
+              position: "absolute",
+              top: 12,
+              right: 12,
+              padding: "3px 8px",
+              background: "rgba(12,12,12,0.8)",
+              border: "1px solid rgba(255,255,255,0.08)",
+              borderRadius: 6,
+              fontFamily: "JetBrains Mono, monospace",
+              fontSize: 10,
+              color: "var(--fg-muted)",
+              backdropFilter: "blur(8px)",
             }}
           >
-            {project.title}
-          </h3>
-          <a
-            href={project.link}
-            aria-label={`Open ${project.title}`}
+            {project.year}
+          </div>
+        </div>
+
+        <div
+          style={{
+            padding: "20px 24px",
+            flex: 1,
+            display: "flex",
+            flexDirection: "column",
+            gap: 12,
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              alignItems: "flex-start",
+              justifyContent: "space-between",
+              gap: 8,
+            }}
+          >
+            <h3
+              className="font-sans font-semibold"
+              style={{
+                fontSize: large ? "1.25rem" : "1.05rem",
+                color: "var(--fg)",
+                lineHeight: 1.2,
+              }}
+            >
+              {project.title}
+            </h3>
+          </div>
+
+          <p
             style={{
               color: "var(--fg-muted)",
-              flexShrink: 0,
-              transition: "color 0.2s",
+              fontSize: "0.85rem",
+              lineHeight: 1.65,
+              flex: 1,
             }}
-            onMouseEnter={(e) =>
-              ((e.currentTarget as HTMLElement).style.color = "var(--accent)")
-            }
-            onMouseLeave={(e) =>
-              ((e.currentTarget as HTMLElement).style.color = "var(--fg-muted)")
-            }
           >
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-              <path
-                d="M4 12L12 4M12 4H6M12 4v6"
-                stroke="currentColor"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </a>
-        </div>
+            {project.description}
+          </p>
 
-        <p
-          style={{
-            color: "var(--fg-muted)",
-            fontSize: "0.85rem",
-            lineHeight: 1.65,
-            flex: 1,
-          }}
-        >
-          {project.description}
-        </p>
-
-        <div
-          style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 4 }}
-        >
-          {project.tags.map((tag) => (
-            <span key={tag} className="tech-pill">
-              {tag}
-            </span>
-          ))}
+          <div
+            style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 4 }}
+          >
+            {project.tags.map((tag) => (
+              <span key={tag} className="tech-pill">
+                {tag}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
-    </div>
+    </a>
   );
 }

@@ -47,7 +47,7 @@ const projects: Project[] = [
     imageAlt:
       "AI resume builder interface with customizable templates and live preview",
     year: "2025",
-    link: "https://resume-lens-sigma.vercel.app/",
+    link: "https://resume-lens-psi.vercel.app/",
     featured: true,
   },
   {
